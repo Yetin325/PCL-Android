@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="22dp"
+    android:viewportWidth="66"
+    android:viewportHeight="33">
+    <!-- Authentic PCL2 top-bar vector wordmark path adapted from FormMain.xaml -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,29 v-25 h6 a7,7 0 0 1 0,14 h-6 M40.5,6.5 a10,11.5 0 1 0 0,18 M49,2.5 v24.5 h13.5"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

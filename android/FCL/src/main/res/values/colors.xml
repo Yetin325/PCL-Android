@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Authentic PCL2 Classic Sky-Blue Palette (Application.xaml) -->
+    <color name="default_theme_color">#1370F3</color>
+    <color name="default_theme_color_dark">#2E7CE8</color>
+    <color name="pcl_blue_deep">#0B5BCB</color>
+    <color name="pcl_blue_primary">#1370F3</color>
+    <color name="pcl_blue_bright">#4890F5</color>
+    <color name="pcl_blue_soft">#96C0F9</color>
+    <color name="pcl_blue_tint">#D5E6FD</color>
+    <color name="pcl_blue_bg">#EAF2FE</color>
+    <color name="pcl_text_primary">#343D4A</color>
+    <color name="pcl_text_secondary">#737373</color>
+    <color name="pcl_sidebar_bg">#F2FFFFFF</color>
+    <color name="pcl_sidebar_divider">#1A1370F3</color>
+    <color name="pcl_card_bg">#F5FFFFFF</color>
+    <color name="pcl_card_stroke">#FFD5E6FD</color>
+    <color name="pcl_chip_bg">#FFEAF2FE</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ui_bg_color">#F2FFFFFF</color>
+    <color name="right_menu_color">#F2FFFFFF</color>
+    <color name="icon_background_color">#FFFFFF</color>
+    <color name="primary_text">#343D4A</color>
+    <!-- 原 FCLLibrary 模块颜色（模块已并入 FCL） -->
+    <color name="dialog_background">#F7FAFF</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pcl_text_primary">#F0F4FA</color>
+    <color name="pcl_text_secondary">#A0AFC4</color>
+    <color name="pcl_sidebar_bg">#EA18202E</color>
+    <color name="pcl_sidebar_divider">#334890F5</color>
+    <color name="pcl_card_bg">#E61E2738</color>
+    <color name="pcl_card_stroke">#FF2D3B54</color>
+    <color name="pcl_chip_bg">#FF253249</color>
+    <color name="ui_bg_color">#EA18202E</color>
+    <color name="right_menu_color">#EA18202E</color>
+    <color name="primary_text">#FFFFFF</color>
+    <!-- 原 FCLLibrary 模块颜色（模块已并入 FCL） -->
+    <color name="dialog_background">#1B2230</color>
+</resources>
